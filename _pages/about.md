@@ -56,6 +56,7 @@ I am also always happy to connect with fellow students and researchers. Feel fre
 </style>
 
 <div class="news-container">
+  <div class="news-item">• <strong>[2026/09]</strong> 🎉 1 paper accepted to <strong>AAAI 2027</strong>! Huge thanks to all collaborators!</div>
   <div class="news-item">• <strong>[2026/10]</strong> 🔥 Released <a href="https://arxiv.org/abs/2610.25950">AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments</a>! Explore the <a href="https://hkust-knowcomp.github.io/AdaExploreBench/">project page</a>, <a href="https://github.com/HKUST-KnowComp/AdaExploreBench">code</a>, and <a href="https://huggingface.co/datasets/Roryaccout/AdaExploreBench">dataset</a>.</div>
   <div class="news-item">• <strong>[2026/09]</strong> 🎉 1 paper accepted to <strong>NeurIPS 2026</strong>! Huge thanks to all collaborators!</div>
   <div class="news-item">• <strong>[2026/08]</strong> 🎉 7 papers accepted to <strong>EMNLP 2026</strong>! Huge thanks to all collaborators!</div>
